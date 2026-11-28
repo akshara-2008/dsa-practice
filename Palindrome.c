@@ -1,7 +1,8 @@
 bool isPalindrome(int x) {
-    int dig , rev = 0, n = x;
+    int dig, n = x;
+    long long rev = 0;
     
-    if ( n > 0){
+    if ( n >= 0){
        while ( n != 0 ){
         dig = n % 10;
         rev = rev*10 + dig;
@@ -13,11 +14,7 @@ bool isPalindrome(int x) {
       return 0;
 
 
-    if ( rev == x){
-        return 1;
-    }
-
-    else 
-      return 0;
     
+
+    return ( rev == x);
 }
